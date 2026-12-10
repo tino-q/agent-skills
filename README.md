@@ -8,6 +8,7 @@ Agents aren't deterministic. The process around them can be.
 
 | Skill | What it does |
 |---|---|
+| [coding-conventions](coding-conventions/SKILL.md) | How I want an agent to code: delivery modes, thinking before coding, surgical changes, code and test style |
 | [design-first](design-first/SKILL.md) | Picks the right amount of design for a change and gets it approved before any code |
 | [test-audit](test-audit/SKILL.md) | Rejects tests without regression value; flags brittle and duplicated ones |
 | [self-review-before-merge](self-review-before-merge/SKILL.md) | The author reviews their own diff as if it were someone else's |
